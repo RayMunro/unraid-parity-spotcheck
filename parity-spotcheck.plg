@@ -14,23 +14,6 @@
         support="https://github.com/&github;/issues"
         project="https://github.com/&github;"
         readme="https://github.com/&github;#readme">
-<CHANGES>
-### 2026.09.14a
-- Fix the install-success message printing a hardcoded old version number instead of the version actually installed (the message lived inside a CDATA install script, so the &amp;version; entity was never expanded there).
-
-### 2026.09.14
-- Add a plugin icon, shown on the Settings page and in Community Applications.
-
-### 2026.09.10b
-- Settings page now polls a new status.php JSON endpoint every 3 seconds and updates status, counters and recent-history table in place, without a full page reload.
-
-### 2026.09.10a
-- Fixed disks.ini parsing: section headers are written as ["name"], not [name], so the parity-status check always read "none" and refused to run. Confirmed against a live disks.ini.
-- Now reads disks.ini's exact `sectors` field for the parity device (512-byte units, matching mdcmd's offset unit) instead of deriving it from `size` in KB, removing a small rounding error.
-
-### 2026.09.10
-- Initial release.
-</CHANGES>
 <FILE Name="/usr/local/emhttp/plugins/parity-spotcheck/icon.svg">
 <INLINE><![CDATA[
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
